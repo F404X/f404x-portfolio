@@ -247,6 +247,13 @@ figcaption span:last-child { color: var(--muted); }
   position: absolute;
   inset: 0;
 }
+/* Cards without a repository link (closed source) stretch the visit link instead. */
+.project__actions > .project__visit:only-child { position: static; }
+.project__actions > .project__visit:only-child::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
 .project:focus-within {
   border-color: var(--accent);
   box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 35%, transparent);

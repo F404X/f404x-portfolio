@@ -204,7 +204,13 @@ const portfolioTranslations = {
     "tunnelStep2": "Select a WireGuard route",
     "tunnelStep3": "Connect through Proton VPN",
     "tunnel": "A Windows app that routes selected programs through Proton VPN using WireGuard and WireSock. Manage VPN routes and connection diagnostics in one interface.",
-    "tunnelDownload": "Download"
+    "tunnelDownload": "Download",
+    "aniIndex": "06 / CARD COLLECTION",
+    "aniStep1": "Open a pack",
+    "aniStep2": "Check the odds",
+    "aniStep3": "Build your collection",
+    "ani": "A web app for opening anime character card packs and building a collection across six rarities. Track packs opened, unique characters and total cards.",
+    "aniTag": "Card collection"
   },
   "pt": {
     "retroView": "Internet antiga",
@@ -275,7 +281,13 @@ const portfolioTranslations = {
     "tunnelStep2": "Selecione uma rota WireGuard",
     "tunnelStep3": "Conecte pela Proton VPN",
     "tunnel": "Aplicativo para Windows que direciona programas selecionados pela Proton VPN usando WireGuard e WireSock. Gerencie rotas VPN e diagnósticos de conexão em uma interface.",
-    "tunnelDownload": "Baixar"
+    "tunnelDownload": "Baixar",
+    "aniIndex": "06 / COLEÇÃO DE CARTAS",
+    "aniStep1": "Abra um pacote",
+    "aniStep2": "Confira as chances",
+    "aniStep3": "Monte sua coleção",
+    "ani": "Aplicativo web para abrir pacotes de cartas de personagens de anime e montar uma coleção com seis raridades. Acompanhe pacotes abertos, personagens únicos e total de cartas.",
+    "aniTag": "Coleção de cartas"
   },
   "es": {
     "retroView": "Web clásica",
@@ -346,7 +358,13 @@ const portfolioTranslations = {
     "tunnelStep2": "Selecciona una ruta WireGuard",
     "tunnelStep3": "Conecta mediante Proton VPN",
     "tunnel": "Aplicación para Windows que dirige programas seleccionados por Proton VPN mediante WireGuard y WireSock. Gestiona rutas VPN y diagnósticos de conexión desde una interfaz.",
-    "tunnelDownload": "Descargar"
+    "tunnelDownload": "Descargar",
+    "aniIndex": "06 / COLECCIÓN DE CARTAS",
+    "aniStep1": "Abre un sobre",
+    "aniStep2": "Consulta las probabilidades",
+    "aniStep3": "Arma tu colección",
+    "ani": "Aplicación web para abrir sobres de cartas de personajes de anime y armar una colección con seis rarezas. Sigue los sobres abiertos, los personajes únicos y el total de cartas.",
+    "aniTag": "Colección de cartas"
   },
   "zh": {
     "retroView": "怀旧网页",
@@ -417,7 +435,13 @@ const portfolioTranslations = {
     "tunnelStep2": "选择 WireGuard 路由",
     "tunnelStep3": "通过 Proton VPN 连接",
     "tunnel": "Windows 应用程序，借助 WireGuard 和 WireSock 使选定程序通过 Proton VPN 连接，并在同一界面管理 VPN 路由和连接诊断。",
-    "tunnelDownload": "下载"
+    "tunnelDownload": "下载",
+    "aniIndex": "06 / 卡牌收藏",
+    "aniStep1": "开启卡包",
+    "aniStep2": "查看概率",
+    "aniStep3": "构建你的收藏",
+    "ani": "网页应用，可开启动漫角色卡包，并收集六种稀有度的卡牌。可查看已开卡包、独特角色和卡牌总数。",
+    "aniTag": "卡牌收藏"
   },
   "ja": {
     "retroView": "レトロなウェブ",
@@ -488,7 +512,13 @@ const portfolioTranslations = {
     "tunnelStep2": "WireGuard ルートを選択",
     "tunnelStep3": "Proton VPN で接続",
     "tunnel": "WireGuard と WireSock を使い、選択したプログラムだけを Proton VPN 経由で通信させる Windows アプリ。VPN ルートと接続診断を一つの画面で管理できます。",
-    "tunnelDownload": "ダウンロード"
+    "tunnelDownload": "ダウンロード",
+    "aniIndex": "06 / カードコレクション",
+    "aniStep1": "パックを開ける",
+    "aniStep2": "排出率を確認",
+    "aniStep3": "コレクションを作る",
+    "ani": "アニメキャラクターのカードパックを開けて、6段階のレアリティでコレクションを作れるWebアプリです。開封数、ユニークキャラ数、総カード数を確認できます。",
+    "aniTag": "カード収集"
   },
   "ru": {
     "retroView": "Старый веб",
@@ -559,7 +589,13 @@ const portfolioTranslations = {
     "tunnelStep2": "Выберите маршрут WireGuard",
     "tunnelStep3": "Подключитесь через Proton VPN",
     "tunnel": "Приложение для Windows, направляющее трафик выбранных программ через Proton VPN с помощью WireGuard и WireSock. Управляйте маршрутами VPN и диагностикой подключений в одном окне.",
-    "tunnelDownload": "Скачать"
+    "tunnelDownload": "Скачать",
+    "aniIndex": "06 / КОЛЛЕКЦИЯ КАРТ",
+    "aniStep1": "Откройте набор",
+    "aniStep2": "Проверьте шансы",
+    "aniStep3": "Соберите коллекцию",
+    "ani": "Веб-приложение для открытия наборов карт с аниме-персонажами и сбора коллекции из шести редкостей. Показывает открытые наборы, уникальных персонажей и общее число карт.",
+    "aniTag": "Коллекция карт"
   },
   "fr": {
     "retroView": "Web rétro",
@@ -630,7 +666,13 @@ const portfolioTranslations = {
     "tunnelStep2": "Choisir une route WireGuard",
     "tunnelStep3": "Se connecter via Proton VPN",
     "tunnel": "Application Windows qui fait passer les programmes sélectionnés par Proton VPN avec WireGuard et WireSock. Gérez les routes VPN et les diagnostics de connexion dans une seule interface.",
-    "tunnelDownload": "Télécharger"
+    "tunnelDownload": "Télécharger",
+    "aniIndex": "06 / COLLECTION DE CARTES",
+    "aniStep1": "Ouvrez un pack",
+    "aniStep2": "Consultez les probabilités",
+    "aniStep3": "Composez votre collection",
+    "ani": "Application web pour ouvrir des packs de cartes de personnages d’anime et composer une collection répartie sur six raretés. Suivez les packs ouverts, les personnages uniques et le total de cartes.",
+    "aniTag": "Collection de cartes"
   },
   "de": {
     "retroView": "Retro-Web",
@@ -701,7 +743,13 @@ const portfolioTranslations = {
     "tunnelStep2": "WireGuard-Route wählen",
     "tunnelStep3": "Über Proton VPN verbinden",
     "tunnel": "Windows-App, die ausgewählte Programme über Proton VPN mit WireGuard und WireSock leitet. VPN-Routen und Verbindungsdiagnosen lassen sich zentral verwalten.",
-    "tunnelDownload": "Herunterladen"
+    "tunnelDownload": "Herunterladen",
+    "aniIndex": "06 / KARTENSAMMLUNG",
+    "aniStep1": "Pack öffnen",
+    "aniStep2": "Chancen prüfen",
+    "aniStep3": "Sammlung aufbauen",
+    "ani": "Web-App zum Öffnen von Kartenpacks mit Anime-Charakteren und zum Aufbau einer Sammlung in sechs Seltenheitsstufen. Zeigt geöffnete Packs, einzigartige Charaktere und die Gesamtzahl der Karten.",
+    "aniTag": "Kartensammlung"
   },
   "it": {
     "retroView": "Web retrò",
@@ -772,7 +820,13 @@ const portfolioTranslations = {
     "tunnelStep2": "Seleziona una rotta WireGuard",
     "tunnelStep3": "Connettiti tramite Proton VPN",
     "tunnel": "App Windows che instrada i programmi selezionati tramite Proton VPN usando WireGuard e WireSock. Gestisci rotte VPN e diagnostica delle connessioni in un'unica interfaccia.",
-    "tunnelDownload": "Scarica"
+    "tunnelDownload": "Scarica",
+    "aniIndex": "06 / COLLEZIONE DI CARTE",
+    "aniStep1": "Apri un pacchetto",
+    "aniStep2": "Controlla le probabilità",
+    "aniStep3": "Crea la tua collezione",
+    "ani": "App web per aprire pacchetti di carte di personaggi anime e creare una collezione su sei livelli di rarità. Tieni traccia di pacchetti aperti, personaggi unici e carte totali.",
+    "aniTag": "Collezione di carte"
   },
   "nl": {
     "retroView": "Retro-web",
@@ -843,7 +897,13 @@ const portfolioTranslations = {
     "tunnelStep2": "Selecteer een WireGuard-route",
     "tunnelStep3": "Maak verbinding via Proton VPN",
     "tunnel": "Windows-app die geselecteerde programma's via Proton VPN leidt met WireGuard en WireSock. Beheer VPN-routes en verbindingsdiagnostiek vanuit één interface.",
-    "tunnelDownload": "Downloaden"
+    "tunnelDownload": "Downloaden",
+    "aniIndex": "06 / KAARTENCOLLECTIE",
+    "aniStep1": "Open een pakje",
+    "aniStep2": "Bekijk de kansen",
+    "aniStep3": "Bouw je collectie",
+    "ani": "Webapp om pakjes met animepersonagekaarten te openen en een collectie in zes zeldzaamheidsniveaus op te bouwen. Volg geopende pakjes, unieke personages en het totale aantal kaarten.",
+    "aniTag": "Kaartencollectie"
   },
   "pl": {
     "retroView": "Stara sieć",
@@ -914,7 +974,13 @@ const portfolioTranslations = {
     "tunnelStep2": "Wybierz trasę WireGuard",
     "tunnelStep3": "Połącz przez Proton VPN",
     "tunnel": "Aplikacja Windows kierująca wybrane programy przez Proton VPN za pomocą WireGuard i WireSock. Zarządzaj trasami VPN i diagnostyką połączeń w jednym interfejsie.",
-    "tunnelDownload": "Pobierz"
+    "tunnelDownload": "Pobierz",
+    "aniIndex": "06 / KOLEKCJA KART",
+    "aniStep1": "Otwórz paczkę",
+    "aniStep2": "Sprawdź szanse",
+    "aniStep3": "Zbuduj kolekcję",
+    "ani": "Aplikacja webowa do otwierania paczek z kartami postaci z anime i budowania kolekcji w sześciu poziomach rzadkości. Pokazuje otwarte paczki, unikalne postacie i łączną liczbę kart.",
+    "aniTag": "Kolekcja kart"
   },
   "sv": {
     "retroView": "Retro-webb",
@@ -985,7 +1051,13 @@ const portfolioTranslations = {
     "tunnelStep2": "Välj en WireGuard-rutt",
     "tunnelStep3": "Anslut via Proton VPN",
     "tunnel": "Windows-app som leder valda program via Proton VPN med WireGuard och WireSock. Hantera VPN-rutter och anslutningsdiagnostik i ett gränssnitt.",
-    "tunnelDownload": "Ladda ner"
+    "tunnelDownload": "Ladda ner",
+    "aniIndex": "06 / KORTSAMLING",
+    "aniStep1": "Öppna ett paket",
+    "aniStep2": "Se oddsen",
+    "aniStep3": "Bygg din samling",
+    "ani": "Webbapp för att öppna kortpaket med animekaraktärer och bygga en samling i sex sällsynthetsnivåer. Följ öppnade paket, unika karaktärer och totalt antal kort.",
+    "aniTag": "Kortsamling"
   },
   "tr": {
     "retroView": "Eski internet",
@@ -1056,7 +1128,13 @@ const portfolioTranslations = {
     "tunnelStep2": "WireGuard rotası seç",
     "tunnelStep3": "Proton VPN üzerinden bağlan",
     "tunnel": "Seçilen programları WireGuard ve WireSock kullanarak Proton VPN üzerinden yönlendiren Windows uygulaması. VPN rotalarını ve bağlantı tanılamalarını tek arayüzden yönetin.",
-    "tunnelDownload": "İndir"
+    "tunnelDownload": "İndir",
+    "aniIndex": "06 / KART KOLEKSİYONU",
+    "aniStep1": "Bir paket aç",
+    "aniStep2": "Olasılıkları gör",
+    "aniStep3": "Koleksiyonunu oluştur",
+    "ani": "Anime karakter kartı paketleri açıp altı nadirlik seviyesinde koleksiyon oluşturmanı sağlayan web uygulaması. Açılan paketleri, benzersiz karakterleri ve toplam kartı takip et.",
+    "aniTag": "Kart koleksiyonu"
   },
   "ar": {
     "retroView": "الويب القديم",
@@ -1127,7 +1205,13 @@ const portfolioTranslations = {
     "tunnelStep2": "اختر مسار WireGuard",
     "tunnelStep3": "اتصل عبر Proton VPN",
     "tunnel": "تطبيق Windows يوجّه البرامج المحددة عبر Proton VPN باستخدام WireGuard وWireSock، مع إدارة مسارات VPN وتشخيص الاتصال من واجهة واحدة.",
-    "tunnelDownload": "تنزيل"
+    "tunnelDownload": "تنزيل",
+    "aniIndex": "06 / مجموعة بطاقات",
+    "aniStep1": "افتح حزمة",
+    "aniStep2": "تحقق من الاحتمالات",
+    "aniStep3": "كوّن مجموعتك",
+    "ani": "تطبيق ويب لفتح حزم بطاقات شخصيات الأنمي وبناء مجموعة بست درجات ندرة. تابع الحزم المفتوحة والشخصيات الفريدة وإجمالي البطاقات.",
+    "aniTag": "مجموعة بطاقات"
   },
   "he": {
     "retroView": "אינטרנט ישן",
@@ -1198,7 +1282,13 @@ const portfolioTranslations = {
     "tunnelStep2": "בחר נתיב WireGuard",
     "tunnelStep3": "התחבר דרך Proton VPN",
     "tunnel": "יישום Windows שמנתב תוכניות נבחרות דרך Proton VPN בעזרת WireGuard ו-WireSock. מאפשר לנהל נתיבי VPN ואבחון חיבור מממשק אחד.",
-    "tunnelDownload": "הורדה"
+    "tunnelDownload": "הורדה",
+    "aniIndex": "06 / אוסף קלפים",
+    "aniStep1": "פתחו חבילה",
+    "aniStep2": "בדקו את הסיכויים",
+    "aniStep3": "בנו את האוסף",
+    "ani": "אפליקציית ווב לפתיחת חבילות קלפי דמויות אנימה ולבניית אוסף בשש רמות נדירות. עקבו אחר חבילות שנפתחו, דמויות ייחודיות וסך הקלפים.",
+    "aniTag": "אוסף קלפים"
   },
   "ko": {
     "retroView": "레트로 웹",
@@ -1269,7 +1359,13 @@ const portfolioTranslations = {
     "tunnelStep2": "WireGuard 경로 선택",
     "tunnelStep3": "Proton VPN으로 연결",
     "tunnel": "WireGuard와 WireSock을 사용해 선택한 프로그램만 Proton VPN으로 연결하는 Windows 앱입니다. 하나의 화면에서 VPN 경로와 연결 진단을 관리할 수 있습니다.",
-    "tunnelDownload": "다운로드"
+    "tunnelDownload": "다운로드",
+    "aniIndex": "06 / 카드 컬렉션",
+    "aniStep1": "팩 열기",
+    "aniStep2": "확률 확인",
+    "aniStep3": "컬렉션 만들기",
+    "ani": "애니메이션 캐릭터 카드 팩을 열고 여섯 가지 희귀도의 컬렉션을 만드는 웹 앱입니다. 개봉한 팩, 고유 캐릭터, 전체 카드 수를 확인할 수 있습니다.",
+    "aniTag": "카드 컬렉션"
   },
   "th": {
     "retroView": "เว็บยุคเก่า",
@@ -1340,7 +1436,13 @@ const portfolioTranslations = {
     "tunnelStep2": "เลือกเส้นทาง WireGuard",
     "tunnelStep3": "เชื่อมต่อผ่าน Proton VPN",
     "tunnel": "แอป Windows ที่ส่งข้อมูลเฉพาะโปรแกรมที่เลือกผ่าน Proton VPN โดยใช้ WireGuard และ WireSock พร้อมจัดการเส้นทาง VPN และตรวจสอบการเชื่อมต่อในหน้าจอเดียว",
-    "tunnelDownload": "ดาวน์โหลด"
+    "tunnelDownload": "ดาวน์โหลด",
+    "aniIndex": "06 / สะสมการ์ด",
+    "aniStep1": "เปิดแพ็ก",
+    "aniStep2": "ดูอัตราที่ได้",
+    "aniStep3": "สร้างคอลเลกชัน",
+    "ani": "เว็บแอปสำหรับเปิดแพ็กการ์ดตัวละครอนิเมะและสะสมการ์ดหกระดับความหายาก ติดตามแพ็กที่เปิดแล้ว ตัวละครไม่ซ้ำ และจำนวนการ์ดทั้งหมด",
+    "aniTag": "สะสมการ์ด"
   },
   "vi": {
     "retroView": "Web cổ điển",
@@ -1411,7 +1513,13 @@ const portfolioTranslations = {
     "tunnelStep2": "Chọn tuyến WireGuard",
     "tunnelStep3": "Kết nối qua Proton VPN",
     "tunnel": "Ứng dụng Windows định tuyến các chương trình đã chọn qua Proton VPN bằng WireGuard và WireSock. Quản lý tuyến VPN và chẩn đoán kết nối trong một giao diện.",
-    "tunnelDownload": "Tải xuống"
+    "tunnelDownload": "Tải xuống",
+    "aniIndex": "06 / BỘ SƯU TẬP THẺ",
+    "aniStep1": "Mở một gói",
+    "aniStep2": "Xem tỷ lệ",
+    "aniStep3": "Xây dựng bộ sưu tập",
+    "ani": "Ứng dụng web để mở gói thẻ nhân vật anime và xây dựng bộ sưu tập với sáu độ hiếm. Theo dõi số gói đã mở, nhân vật độc nhất và tổng số thẻ.",
+    "aniTag": "Bộ sưu tập thẻ"
   },
   "id": {
     "retroView": "Web klasik",
@@ -1482,6 +1590,12 @@ const portfolioTranslations = {
     "tunnelStep2": "Pilih rute WireGuard",
     "tunnelStep3": "Hubungkan melalui Proton VPN",
     "tunnel": "Aplikasi Windows yang mengarahkan program terpilih melalui Proton VPN menggunakan WireGuard dan WireSock. Kelola rute VPN dan diagnostik koneksi dalam satu antarmuka.",
-    "tunnelDownload": "Unduh"
+    "tunnelDownload": "Unduh",
+    "aniIndex": "06 / KOLEKSI KARTU",
+    "aniStep1": "Buka satu paket",
+    "aniStep2": "Cek peluangnya",
+    "aniStep3": "Bangun koleksimu",
+    "ani": "Aplikasi web untuk membuka paket kartu karakter anime dan membangun koleksi dengan enam tingkat kelangkaan. Pantau paket yang dibuka, karakter unik, dan total kartu.",
+    "aniTag": "Koleksi kartu"
   }
 };
