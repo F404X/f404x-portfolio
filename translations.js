@@ -136,6 +136,9 @@ const portfolioLanguages = [
 
 const portfolioTranslations = {
   "en": {
+    "learusskiyStep1": "Learn the Cyrillic alphabet",
+    "learusskiyStep2": "Practice pronunciation",
+    "learusskiyStep3": "Write in Russian",
     "learusskiyIndex": "07 / RUSSIAN LEARNING",
     "learusskiy": "An interactive Russian course with Cyrillic, step-by-step lessons, pronunciation practice, and a writing studio.",
     "retroView": "Classic web",
@@ -215,6 +218,9 @@ const portfolioTranslations = {
     "aniTag": "Card collection"
   },
   "pt": {
+    "learusskiyStep1": "Aprenda o alfabeto cirílico",
+    "learusskiyStep2": "Pratique a pronúncia",
+    "learusskiyStep3": "Escreva em russo",
     "learusskiyIndex": "07 / Aprendizado de russo",
     "learusskiy": "Curso interativo de russo com alfabeto cirílico, lições em sequência, prática de pronúncia e um Estúdio de Escrita.",
     "retroView": "Internet antiga",
@@ -294,6 +300,9 @@ const portfolioTranslations = {
     "aniTag": "Coleção de cartas"
   },
   "es": {
+    "learusskiyStep1": "Aprende el alfabeto cirílico",
+    "learusskiyStep2": "Practica la pronunciación",
+    "learusskiyStep3": "Escribe en ruso",
     "learusskiyIndex": "07 / Aprendizaje de ruso",
     "learusskiy": "Curso interactivo de ruso con el alfabeto cirílico, lecciones paso a paso, práctica de pronunciación y un taller de escritura.",
     "retroView": "Web clásica",
@@ -373,6 +382,9 @@ const portfolioTranslations = {
     "aniTag": "Colección de cartas"
   },
   "zh": {
+    "learusskiyStep1": "学习西里尔字母",
+    "learusskiyStep2": "练习发音",
+    "learusskiyStep3": "用俄语写作",
     "learusskiyIndex": "07 / 俄语学习",
     "learusskiy": "互动式俄语课程，包含西里尔字母、循序渐进的课程、发音练习和写作工作坊。",
     "retroView": "怀旧网页",
@@ -452,6 +464,9 @@ const portfolioTranslations = {
     "aniTag": "卡牌收藏"
   },
   "ja": {
+    "learusskiyStep1": "キリル文字を学ぶ",
+    "learusskiyStep2": "発音を練習する",
+    "learusskiyStep3": "ロシア語で書く",
     "learusskiyIndex": "07 / ロシア語学習",
     "learusskiy": "キリル文字、段階的なレッスン、発音練習、作文スタジオがそろったインタラクティブなロシア語コース。",
     "retroView": "レトロなウェブ",
@@ -531,6 +546,9 @@ const portfolioTranslations = {
     "aniTag": "カード収集"
   },
   "ru": {
+    "learusskiyStep1": "Изучайте кириллицу",
+    "learusskiyStep2": "Тренируйте произношение",
+    "learusskiyStep3": "Пишите по-русски",
     "learusskiyIndex": "07 / Изучение русского",
     "learusskiy": "Интерактивный курс русского языка: кириллица, пошаговые уроки, упражнения на произношение и студия письма.",
     "retroView": "Старый веб",
@@ -610,6 +628,9 @@ const portfolioTranslations = {
     "aniTag": "Коллекция карт"
   },
   "fr": {
+    "learusskiyStep1": "Apprenez l’alphabet cyrillique",
+    "learusskiyStep2": "Travaillez votre prononciation",
+    "learusskiyStep3": "Écrivez en russe",
     "learusskiyIndex": "07 / Apprentissage du russe",
     "learusskiy": "Cours interactif de russe avec alphabet cyrillique, leçons progressives, exercices de prononciation et atelier d’écriture.",
     "retroView": "Web rétro",
@@ -689,6 +710,9 @@ const portfolioTranslations = {
     "aniTag": "Collection de cartes"
   },
   "de": {
+    "learusskiyStep1": "Lerne das kyrillische Alphabet",
+    "learusskiyStep2": "Übe die Aussprache",
+    "learusskiyStep3": "Schreibe auf Russisch",
     "learusskiyIndex": "07 / Russisch lernen",
     "learusskiy": "Interaktiver Russischkurs mit kyrillischem Alphabet, aufeinander aufbauenden Lektionen, Ausspracheübungen und einer Schreibwerkstatt.",
     "retroView": "Retro-Web",
@@ -768,6 +792,9 @@ const portfolioTranslations = {
     "aniTag": "Kartensammlung"
   },
   "it": {
+    "learusskiyStep1": "Impara l’alfabeto cirillico",
+    "learusskiyStep2": "Esercitati con la pronuncia",
+    "learusskiyStep3": "Scrivi in russo",
     "learusskiyIndex": "07 / Imparare il russo",
     "learusskiy": "Corso interattivo di russo con alfabeto cirillico, lezioni graduali, esercizi di pronuncia e un laboratorio di scrittura.",
     "retroView": "Web retrò",
@@ -847,6 +874,9 @@ const portfolioTranslations = {
     "aniTag": "Collezione di carte"
   },
   "nl": {
+    "learusskiyStep1": "Leer het cyrillische alfabet",
+    "learusskiyStep2": "Oefen de uitspraak",
+    "learusskiyStep3": "Schrijf in het Russisch",
     "learusskiyIndex": "07 / Russisch leren",
     "learusskiy": "Interactieve cursus Russisch met het cyrillische alfabet, stapsgewijze lessen, uitspraakopdrachten en een schrijfatelier.",
     "retroView": "Retro-web",
@@ -926,6 +956,9 @@ const portfolioTranslations = {
     "aniTag": "Kaartencollectie"
   },
   "pl": {
+    "learusskiyStep1": "Naucz się cyrylicy",
+    "learusskiyStep2": "Ćwicz wymowę",
+    "learusskiyStep3": "Pisz po rosyjsku",
     "learusskiyIndex": "07 / Nauka rosyjskiego",
     "learusskiy": "Interaktywny kurs rosyjskiego z cyrylicą, lekcjami krok po kroku, ćwiczeniami wymowy i pracownią pisania.",
     "retroView": "Stara sieć",
@@ -1005,6 +1038,9 @@ const portfolioTranslations = {
     "aniTag": "Kolekcja kart"
   },
   "sv": {
+    "learusskiyStep1": "Lär dig det kyrilliska alfabetet",
+    "learusskiyStep2": "Öva på uttalet",
+    "learusskiyStep3": "Skriv på ryska",
     "learusskiyIndex": "07 / Lär dig ryska",
     "learusskiy": "Interaktiv ryskkurs med kyrilliska alfabetet, stegvisa lektioner, uttalsövningar och en skrivarstudio.",
     "retroView": "Retro-webb",
@@ -1084,6 +1120,9 @@ const portfolioTranslations = {
     "aniTag": "Kortsamling"
   },
   "tr": {
+    "learusskiyStep1": "Kiril alfabesini öğren",
+    "learusskiyStep2": "Telaffuz alıştırması yap",
+    "learusskiyStep3": "Rusça yaz",
     "learusskiyIndex": "07 / Rusça öğrenimi",
     "learusskiy": "Kiril alfabesi, adım adım dersler, telaffuz alıştırmaları ve yazma atölyesi içeren etkileşimli Rusça kursu.",
     "retroView": "Eski internet",
@@ -1163,6 +1202,9 @@ const portfolioTranslations = {
     "aniTag": "Kart koleksiyonu"
   },
   "ar": {
+    "learusskiyStep1": "تعلّم الأبجدية السيريلية",
+    "learusskiyStep2": "تدرّب على النطق",
+    "learusskiyStep3": "اكتب بالروسية",
     "learusskiyIndex": "07 / تعلّم الروسية",
     "learusskiy": "دورة تفاعلية لتعلّم الروسية تشمل الأبجدية السيريلية ودروسًا متدرجة وتمارين النطق وورشة للكتابة.",
     "retroView": "الويب القديم",
@@ -1242,6 +1284,9 @@ const portfolioTranslations = {
     "aniTag": "مجموعة بطاقات"
   },
   "he": {
+    "learusskiyStep1": "למדו את האלפבית הקירילי",
+    "learusskiyStep2": "תרגלו הגייה",
+    "learusskiyStep3": "כתבו ברוסית",
     "learusskiyIndex": "07 / לימוד רוסית",
     "learusskiy": "קורס רוסית אינטראקטיבי עם האלפבית הקירילי, שיעורים מדורגים, תרגילי הגייה וסדנת כתיבה.",
     "retroView": "אינטרנט ישן",
@@ -1321,6 +1366,9 @@ const portfolioTranslations = {
     "aniTag": "אוסף קלפים"
   },
   "ko": {
+    "learusskiyStep1": "키릴 문자 배우기",
+    "learusskiyStep2": "발음 연습하기",
+    "learusskiyStep3": "러시아어로 쓰기",
     "learusskiyIndex": "07 / 러시아어 학습",
     "learusskiy": "키릴 문자, 단계별 수업, 발음 연습, 작문 스튜디오를 제공하는 대화형 러시아어 강좌.",
     "retroView": "레트로 웹",
@@ -1400,6 +1448,9 @@ const portfolioTranslations = {
     "aniTag": "카드 컬렉션"
   },
   "th": {
+    "learusskiyStep1": "เรียนอักษรซีริลลิก",
+    "learusskiyStep2": "ฝึกการออกเสียง",
+    "learusskiyStep3": "เขียนเป็นภาษารัสเซีย",
     "learusskiyIndex": "07 / เรียนภาษารัสเซีย",
     "learusskiy": "คอร์สภาษารัสเซียแบบโต้ตอบ มีอักษรซีริลลิก บทเรียนทีละขั้น แบบฝึกการออกเสียง และสตูดิโอฝึกเขียน",
     "retroView": "เว็บยุคเก่า",
@@ -1479,6 +1530,9 @@ const portfolioTranslations = {
     "aniTag": "สะสมการ์ด"
   },
   "vi": {
+    "learusskiyStep1": "Học bảng chữ cái Kirin",
+    "learusskiyStep2": "Luyện phát âm",
+    "learusskiyStep3": "Viết bằng tiếng Nga",
     "learusskiyIndex": "07 / Học tiếng Nga",
     "learusskiy": "Khóa học tiếng Nga tương tác với bảng chữ cái Kirin, bài học theo từng bước, luyện phát âm và phòng luyện viết.",
     "retroView": "Web cổ điển",
@@ -1558,6 +1612,9 @@ const portfolioTranslations = {
     "aniTag": "Bộ sưu tập thẻ"
   },
   "id": {
+    "learusskiyStep1": "Pelajari alfabet Kiril",
+    "learusskiyStep2": "Latih pelafalan",
+    "learusskiyStep3": "Tulis dalam bahasa Rusia",
     "learusskiyIndex": "07 / Belajar bahasa Rusia",
     "learusskiy": "Kursus bahasa Rusia interaktif dengan alfabet Kiril, pelajaran bertahap, latihan pelafalan, dan studio menulis.",
     "retroView": "Web klasik",
