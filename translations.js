@@ -136,6 +136,8 @@ const portfolioLanguages = [
 
 const portfolioTranslations = {
   "en": {
+    "learusskiyIndex": "07 / RUSSIAN LEARNING",
+    "learusskiy": "An interactive Russian course with Cyrillic, step-by-step lessons, pronunciation practice, and a writing studio.",
     "retroView": "Classic web",
     "modernView": "Modern web",
     "skip": "Skip to content",
@@ -213,6 +215,8 @@ const portfolioTranslations = {
     "aniTag": "Card collection"
   },
   "pt": {
+    "learusskiyIndex": "07 / Aprendizado de russo",
+    "learusskiy": "Curso interativo de russo com alfabeto cirílico, lições em sequência, prática de pronúncia e um Estúdio de Escrita.",
     "retroView": "Internet antiga",
     "modernView": "Versão moderna",
     "skip": "Pular para o conteúdo",
@@ -290,6 +294,8 @@ const portfolioTranslations = {
     "aniTag": "Coleção de cartas"
   },
   "es": {
+    "learusskiyIndex": "07 / Aprendizaje de ruso",
+    "learusskiy": "Curso interactivo de ruso con el alfabeto cirílico, lecciones paso a paso, práctica de pronunciación y un taller de escritura.",
     "retroView": "Web clásica",
     "modernView": "Versión moderna",
     "skip": "Saltar al contenido",
@@ -367,6 +373,8 @@ const portfolioTranslations = {
     "aniTag": "Colección de cartas"
   },
   "zh": {
+    "learusskiyIndex": "07 / 俄语学习",
+    "learusskiy": "互动式俄语课程，包含西里尔字母、循序渐进的课程、发音练习和写作工作坊。",
     "retroView": "怀旧网页",
     "modernView": "现代版本",
     "skip": "跳转到内容",
@@ -444,6 +452,8 @@ const portfolioTranslations = {
     "aniTag": "卡牌收藏"
   },
   "ja": {
+    "learusskiyIndex": "07 / ロシア語学習",
+    "learusskiy": "キリル文字、段階的なレッスン、発音練習、作文スタジオがそろったインタラクティブなロシア語コース。",
     "retroView": "レトロなウェブ",
     "modernView": "現代版",
     "skip": "本文に移動",
@@ -521,6 +531,8 @@ const portfolioTranslations = {
     "aniTag": "カード収集"
   },
   "ru": {
+    "learusskiyIndex": "07 / Изучение русского",
+    "learusskiy": "Интерактивный курс русского языка: кириллица, пошаговые уроки, упражнения на произношение и студия письма.",
     "retroView": "Старый веб",
     "modernView": "Современная версия",
     "skip": "Перейти к содержанию",
@@ -598,6 +610,8 @@ const portfolioTranslations = {
     "aniTag": "Коллекция карт"
   },
   "fr": {
+    "learusskiyIndex": "07 / Apprentissage du russe",
+    "learusskiy": "Cours interactif de russe avec alphabet cyrillique, leçons progressives, exercices de prononciation et atelier d’écriture.",
     "retroView": "Web rétro",
     "modernView": "Version moderne",
     "skip": "Aller au contenu",
@@ -675,6 +689,8 @@ const portfolioTranslations = {
     "aniTag": "Collection de cartes"
   },
   "de": {
+    "learusskiyIndex": "07 / Russisch lernen",
+    "learusskiy": "Interaktiver Russischkurs mit kyrillischem Alphabet, aufeinander aufbauenden Lektionen, Ausspracheübungen und einer Schreibwerkstatt.",
     "retroView": "Retro-Web",
     "modernView": "Moderne Ansicht",
     "skip": "Zum Inhalt",
@@ -752,6 +768,8 @@ const portfolioTranslations = {
     "aniTag": "Kartensammlung"
   },
   "it": {
+    "learusskiyIndex": "07 / Imparare il russo",
+    "learusskiy": "Corso interattivo di russo con alfabeto cirillico, lezioni graduali, esercizi di pronuncia e un laboratorio di scrittura.",
     "retroView": "Web retrò",
     "modernView": "Versione moderna",
     "skip": "Vai al contenuto",
@@ -829,6 +847,8 @@ const portfolioTranslations = {
     "aniTag": "Collezione di carte"
   },
   "nl": {
+    "learusskiyIndex": "07 / Russisch leren",
+    "learusskiy": "Interactieve cursus Russisch met het cyrillische alfabet, stapsgewijze lessen, uitspraakopdrachten en een schrijfatelier.",
     "retroView": "Retro-web",
     "modernView": "Moderne versie",
     "skip": "Naar inhoud",
@@ -906,6 +926,8 @@ const portfolioTranslations = {
     "aniTag": "Kaartencollectie"
   },
   "pl": {
+    "learusskiyIndex": "07 / Nauka rosyjskiego",
+    "learusskiy": "Interaktywny kurs rosyjskiego z cyrylicą, lekcjami krok po kroku, ćwiczeniami wymowy i pracownią pisania.",
     "retroView": "Stara sieć",
     "modernView": "Nowoczesna wersja",
     "skip": "Przejdź do treści",
@@ -983,6 +1005,8 @@ const portfolioTranslations = {
     "aniTag": "Kolekcja kart"
   },
   "sv": {
+    "learusskiyIndex": "07 / Lär dig ryska",
+    "learusskiy": "Interaktiv ryskkurs med kyrilliska alfabetet, stegvisa lektioner, uttalsövningar och en skrivarstudio.",
     "retroView": "Retro-webb",
     "modernView": "Modern version",
     "skip": "Hoppa till innehållet",
@@ -1060,6 +1084,8 @@ const portfolioTranslations = {
     "aniTag": "Kortsamling"
   },
   "tr": {
+    "learusskiyIndex": "07 / Rusça öğrenimi",
+    "learusskiy": "Kiril alfabesi, adım adım dersler, telaffuz alıştırmaları ve yazma atölyesi içeren etkileşimli Rusça kursu.",
     "retroView": "Eski internet",
     "modernView": "Modern sürüm",
     "skip": "İçeriğe geç",
@@ -1137,6 +1163,8 @@ const portfolioTranslations = {
     "aniTag": "Kart koleksiyonu"
   },
   "ar": {
+    "learusskiyIndex": "07 / تعلّم الروسية",
+    "learusskiy": "دورة تفاعلية لتعلّم الروسية تشمل الأبجدية السيريلية ودروسًا متدرجة وتمارين النطق وورشة للكتابة.",
     "retroView": "الويب القديم",
     "modernView": "النسخة الحديثة",
     "skip": "انتقل إلى المحتوى",
@@ -1214,6 +1242,8 @@ const portfolioTranslations = {
     "aniTag": "مجموعة بطاقات"
   },
   "he": {
+    "learusskiyIndex": "07 / לימוד רוסית",
+    "learusskiy": "קורס רוסית אינטראקטיבי עם האלפבית הקירילי, שיעורים מדורגים, תרגילי הגייה וסדנת כתיבה.",
     "retroView": "אינטרנט ישן",
     "modernView": "גרסה מודרנית",
     "skip": "דלג לתוכן",
@@ -1291,6 +1321,8 @@ const portfolioTranslations = {
     "aniTag": "אוסף קלפים"
   },
   "ko": {
+    "learusskiyIndex": "07 / 러시아어 학습",
+    "learusskiy": "키릴 문자, 단계별 수업, 발음 연습, 작문 스튜디오를 제공하는 대화형 러시아어 강좌.",
     "retroView": "레트로 웹",
     "modernView": "현대 버전",
     "skip": "본문으로 건너뛰기",
@@ -1368,6 +1400,8 @@ const portfolioTranslations = {
     "aniTag": "카드 컬렉션"
   },
   "th": {
+    "learusskiyIndex": "07 / เรียนภาษารัสเซีย",
+    "learusskiy": "คอร์สภาษารัสเซียแบบโต้ตอบ มีอักษรซีริลลิก บทเรียนทีละขั้น แบบฝึกการออกเสียง และสตูดิโอฝึกเขียน",
     "retroView": "เว็บยุคเก่า",
     "modernView": "เวอร์ชันใหม่",
     "skip": "ข้ามไปยังเนื้อหา",
@@ -1445,6 +1479,8 @@ const portfolioTranslations = {
     "aniTag": "สะสมการ์ด"
   },
   "vi": {
+    "learusskiyIndex": "07 / Học tiếng Nga",
+    "learusskiy": "Khóa học tiếng Nga tương tác với bảng chữ cái Kirin, bài học theo từng bước, luyện phát âm và phòng luyện viết.",
     "retroView": "Web cổ điển",
     "modernView": "Bản hiện đại",
     "skip": "Đến nội dung",
@@ -1522,6 +1558,8 @@ const portfolioTranslations = {
     "aniTag": "Bộ sưu tập thẻ"
   },
   "id": {
+    "learusskiyIndex": "07 / Belajar bahasa Rusia",
+    "learusskiy": "Kursus bahasa Rusia interaktif dengan alfabet Kiril, pelajaran bertahap, latihan pelafalan, dan studio menulis.",
     "retroView": "Web klasik",
     "modernView": "Versi modern",
     "skip": "Lewati ke konten",

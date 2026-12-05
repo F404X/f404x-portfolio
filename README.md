@@ -11,6 +11,7 @@ The personal portfolio of **Enzo dos Santos (F404X)**, a Computer Science studen
 | [A404DC](https://github.com/F404X/aidc-generator) | Generates QR codes and barcodes in the browser, with live previews, image exports, and batch generation. |
 | [Cartigma](https://github.com/F404X/cartigma) ([play online](https://cartigma.f404x.net/)) | A multilingual geography deduction game with daily and free-play cases, interactive map guesses, adaptive evidence and investigation reports. |
 | [AniDeck](https://anideck.f404x.net/) | A web app for opening anime character card packs and building a collection across six rarities. Closed source; only the live app is linked. |
+| [Learusskiy](https://learusskiy.f404x.net/) ([source code](https://github.com/F404X/learusskiy)) | An interactive Russian course with Cyrillic, step-by-step lessons, pronunciation practice, and a writing studio. |
 
 The **About** and **Toolkit** sections cover my background in web development and automation, including JavaScript, React, Node.js, and WebSockets. In **Contact**, you can copy my email address or use the links below.
 
