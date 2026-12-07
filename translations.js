@@ -136,6 +136,11 @@ const portfolioLanguages = [
 
 const portfolioTranslations = {
   "en": {
+    "morseStep1": "Tap for a dot",
+    "morseStep2": "Hold for a dash",
+    "morseStep3": "Follow the map",
+    "morseIndex": "08 / MORSE LEARNING",
+    "morse": "A browser game for learning Morse code: tap for a dot, hold for a dash, and follow a map of the code tree that lights up as you key.",
     "learusskiyStep1": "Learn the Cyrillic alphabet",
     "learusskiyStep2": "Practice pronunciation",
     "learusskiyStep3": "Write in Russian",
@@ -218,6 +223,11 @@ const portfolioTranslations = {
     "aniTag": "Card collection"
   },
   "pt": {
+    "morseStep1": "Toque para um ponto",
+    "morseStep2": "Segure para um traço",
+    "morseStep3": "Siga o mapa",
+    "morseIndex": "08 / Aprendizado de Morse",
+    "morse": "Um jogo no navegador para aprender código Morse: toque para um ponto, segure para um traço e siga um mapa da árvore do código que se acende enquanto você digita.",
     "learusskiyStep1": "Aprenda o alfabeto cirílico",
     "learusskiyStep2": "Pratique a pronúncia",
     "learusskiyStep3": "Escreva em russo",
@@ -300,6 +310,11 @@ const portfolioTranslations = {
     "aniTag": "Coleção de cartas"
   },
   "es": {
+    "morseStep1": "Toca para un punto",
+    "morseStep2": "Mantén para una raya",
+    "morseStep3": "Sigue el mapa",
+    "morseIndex": "08 / Aprendizaje de Morse",
+    "morse": "Un juego para el navegador que enseña código Morse: toca para un punto, mantén para una raya y sigue un mapa del árbol del código que se ilumina mientras tecleas.",
     "learusskiyStep1": "Aprende el alfabeto cirílico",
     "learusskiyStep2": "Practica la pronunciación",
     "learusskiyStep3": "Escribe en ruso",
@@ -382,6 +397,11 @@ const portfolioTranslations = {
     "aniTag": "Colección de cartas"
   },
   "zh": {
+    "morseStep1": "轻点输入点",
+    "morseStep2": "长按输入划",
+    "morseStep3": "跟随地图",
+    "morseIndex": "08 / 摩尔斯学习",
+    "morse": "在浏览器中学习摩尔斯电码的游戏：轻点输入点，长按输入划，并跟随会随着输入亮起的编码树地图。",
     "learusskiyStep1": "学习西里尔字母",
     "learusskiyStep2": "练习发音",
     "learusskiyStep3": "用俄语写作",
@@ -464,6 +484,11 @@ const portfolioTranslations = {
     "aniTag": "卡牌收藏"
   },
   "ja": {
+    "morseStep1": "タップで短点",
+    "morseStep2": "長押しで長点",
+    "morseStep3": "マップをたどる",
+    "morseIndex": "08 / モールス学習",
+    "morse": "ブラウザで学べるモールス信号ゲーム。タップで短点、長押しで長点を入力すると、符号ツリーのマップが点灯して道筋を示します。",
     "learusskiyStep1": "キリル文字を学ぶ",
     "learusskiyStep2": "発音を練習する",
     "learusskiyStep3": "ロシア語で書く",
@@ -546,6 +571,11 @@ const portfolioTranslations = {
     "aniTag": "カード収集"
   },
   "ru": {
+    "morseStep1": "Короткое нажатие — точка",
+    "morseStep2": "Долгое нажатие — тире",
+    "morseStep3": "Следуйте по карте",
+    "morseIndex": "08 / Изучение азбуки Морзе",
+    "morse": "Браузерная игра для изучения азбуки Морзе: короткое нажатие — точка, долгое — тире, а карта дерева кода подсвечивается по мере ввода.",
     "learusskiyStep1": "Изучайте кириллицу",
     "learusskiyStep2": "Тренируйте произношение",
     "learusskiyStep3": "Пишите по-русски",
@@ -628,6 +658,11 @@ const portfolioTranslations = {
     "aniTag": "Коллекция карт"
   },
   "fr": {
+    "morseStep1": "Appuyez brièvement pour un point",
+    "morseStep2": "Maintenez pour un trait",
+    "morseStep3": "Suivez la carte",
+    "morseIndex": "08 / Apprentissage du morse",
+    "morse": "Un jeu dans le navigateur pour apprendre le code Morse : appuyez brièvement pour un point, maintenez pour un trait et suivez une carte de l’arbre du code qui s’illumine pendant la saisie.",
     "learusskiyStep1": "Apprenez l’alphabet cyrillique",
     "learusskiyStep2": "Travaillez votre prononciation",
     "learusskiyStep3": "Écrivez en russe",
@@ -710,6 +745,11 @@ const portfolioTranslations = {
     "aniTag": "Collection de cartes"
   },
   "de": {
+    "morseStep1": "Kurz tippen für einen Punkt",
+    "morseStep2": "Halten für einen Strich",
+    "morseStep3": "Folge der Karte",
+    "morseIndex": "08 / Morsen lernen",
+    "morse": "Ein Browserspiel zum Lernen des Morsecodes: kurz tippen für einen Punkt, halten für einen Strich und einer Karte des Codebaums folgen, die beim Tasten aufleuchtet.",
     "learusskiyStep1": "Lerne das kyrillische Alphabet",
     "learusskiyStep2": "Übe die Aussprache",
     "learusskiyStep3": "Schreibe auf Russisch",
@@ -792,6 +832,11 @@ const portfolioTranslations = {
     "aniTag": "Kartensammlung"
   },
   "it": {
+    "morseStep1": "Tocca per un punto",
+    "morseStep2": "Tieni premuto per una linea",
+    "morseStep3": "Segui la mappa",
+    "morseIndex": "08 / Imparare il Morse",
+    "morse": "Un gioco nel browser per imparare il codice Morse: tocca per un punto, tieni premuto per una linea e segui una mappa dell’albero del codice che si illumina mentre digiti.",
     "learusskiyStep1": "Impara l’alfabeto cirillico",
     "learusskiyStep2": "Esercitati con la pronuncia",
     "learusskiyStep3": "Scrivi in russo",
@@ -874,6 +919,11 @@ const portfolioTranslations = {
     "aniTag": "Collezione di carte"
   },
   "nl": {
+    "morseStep1": "Tik kort voor een punt",
+    "morseStep2": "Houd ingedrukt voor een streep",
+    "morseStep3": "Volg de kaart",
+    "morseIndex": "08 / Morse leren",
+    "morse": "Een browsergame om morsecode te leren: tik kort voor een punt, houd ingedrukt voor een streep en volg een kaart van de codeboom die oplicht terwijl je seint.",
     "learusskiyStep1": "Leer het cyrillische alfabet",
     "learusskiyStep2": "Oefen de uitspraak",
     "learusskiyStep3": "Schrijf in het Russisch",
@@ -956,6 +1006,11 @@ const portfolioTranslations = {
     "aniTag": "Kaartencollectie"
   },
   "pl": {
+    "morseStep1": "Krótkie naciśnięcie to kropka",
+    "morseStep2": "Przytrzymanie to kreska",
+    "morseStep3": "Podążaj za mapą",
+    "morseIndex": "08 / Nauka alfabetu Morse’a",
+    "morse": "Gra w przeglądarce do nauki alfabetu Morse’a: krótkie naciśnięcie to kropka, przytrzymanie to kreska, a mapa drzewa kodu podświetla się podczas nadawania.",
     "learusskiyStep1": "Naucz się cyrylicy",
     "learusskiyStep2": "Ćwicz wymowę",
     "learusskiyStep3": "Pisz po rosyjsku",
@@ -1038,6 +1093,11 @@ const portfolioTranslations = {
     "aniTag": "Kolekcja kart"
   },
   "sv": {
+    "morseStep1": "Tryck kort för en punkt",
+    "morseStep2": "Håll nere för ett streck",
+    "morseStep3": "Följ kartan",
+    "morseIndex": "08 / Lär dig morse",
+    "morse": "Ett webbläsarspel för att lära sig morsekod: tryck kort för en punkt, håll nere för ett streck och följ en karta över kodträdet som lyser upp medan du knappar.",
     "learusskiyStep1": "Lär dig det kyrilliska alfabetet",
     "learusskiyStep2": "Öva på uttalet",
     "learusskiyStep3": "Skriv på ryska",
@@ -1120,6 +1180,11 @@ const portfolioTranslations = {
     "aniTag": "Kortsamling"
   },
   "tr": {
+    "morseStep1": "Nokta için kısa dokun",
+    "morseStep2": "Çizgi için basılı tut",
+    "morseStep3": "Haritayı izle",
+    "morseIndex": "08 / Mors öğrenimi",
+    "morse": "Mors alfabesini öğreten tarayıcı oyunu: nokta için kısa dokunun, çizgi için basılı tutun ve siz tuşladıkça yanan kod ağacı haritasını izleyin.",
     "learusskiyStep1": "Kiril alfabesini öğren",
     "learusskiyStep2": "Telaffuz alıştırması yap",
     "learusskiyStep3": "Rusça yaz",
@@ -1202,6 +1267,11 @@ const portfolioTranslations = {
     "aniTag": "Kart koleksiyonu"
   },
   "ar": {
+    "morseStep1": "اضغط ضغطة قصيرة للنقطة",
+    "morseStep2": "اضغط مطولًا للشرطة",
+    "morseStep3": "اتبع الخريطة",
+    "morseIndex": "08 / تعلّم مورس",
+    "morse": "لعبة في المتصفح لتعلّم شفرة مورس: اضغط ضغطة قصيرة للنقطة، واضغط مطولًا للشرطة، واتبع خريطة شجرة الشفرة التي تضيء أثناء الإدخال.",
     "learusskiyStep1": "تعلّم الأبجدية السيريلية",
     "learusskiyStep2": "تدرّب على النطق",
     "learusskiyStep3": "اكتب بالروسية",
@@ -1284,6 +1354,11 @@ const portfolioTranslations = {
     "aniTag": "مجموعة بطاقات"
   },
   "he": {
+    "morseStep1": "לחיצה קצרה לנקודה",
+    "morseStep2": "לחיצה ארוכה לקו",
+    "morseStep3": "עקבו אחר המפה",
+    "morseIndex": "08 / לימוד מורס",
+    "morse": "משחק בדפדפן ללימוד קוד מורס: לחיצה קצרה לנקודה, לחיצה ארוכה לקו, ומפה של עץ הקוד שמאירה את הדרך בזמן ההקלדה.",
     "learusskiyStep1": "למדו את האלפבית הקירילי",
     "learusskiyStep2": "תרגלו הגייה",
     "learusskiyStep3": "כתבו ברוסית",
@@ -1366,6 +1441,11 @@ const portfolioTranslations = {
     "aniTag": "אוסף קלפים"
   },
   "ko": {
+    "morseStep1": "짧게 눌러 점",
+    "morseStep2": "길게 눌러 선",
+    "morseStep3": "지도를 따라가기",
+    "morseIndex": "08 / 모스 부호 학습",
+    "morse": "브라우저에서 모스 부호를 배우는 게임입니다. 짧게 누르면 점, 길게 누르면 선이며, 입력할 때 켜지는 부호 트리 지도를 따라가 보세요.",
     "learusskiyStep1": "키릴 문자 배우기",
     "learusskiyStep2": "발음 연습하기",
     "learusskiyStep3": "러시아어로 쓰기",
@@ -1448,6 +1528,11 @@ const portfolioTranslations = {
     "aniTag": "카드 컬렉션"
   },
   "th": {
+    "morseStep1": "แตะสั้นเป็นจุด",
+    "morseStep2": "กดค้างเป็นขีด",
+    "morseStep3": "ตามแผนที่",
+    "morseIndex": "08 / เรียนรหัสมอร์ส",
+    "morse": "เกมบนเบราว์เซอร์สำหรับเรียนรหัสมอร์ส แตะสั้นเป็นจุด กดค้างเป็นขีด แล้วตามแผนที่ต้นไม้รหัสที่สว่างขึ้นขณะที่คุณพิมพ์",
     "learusskiyStep1": "เรียนอักษรซีริลลิก",
     "learusskiyStep2": "ฝึกการออกเสียง",
     "learusskiyStep3": "เขียนเป็นภาษารัสเซีย",
@@ -1530,6 +1615,11 @@ const portfolioTranslations = {
     "aniTag": "สะสมการ์ด"
   },
   "vi": {
+    "morseStep1": "Chạm nhanh để tạo chấm",
+    "morseStep2": "Giữ để tạo gạch",
+    "morseStep3": "Đi theo bản đồ",
+    "morseIndex": "08 / Học mã Morse",
+    "morse": "Trò chơi trên trình duyệt để học mã Morse: chạm nhanh để tạo chấm, giữ để tạo gạch và đi theo bản đồ cây mã sáng lên khi bạn gõ.",
     "learusskiyStep1": "Học bảng chữ cái Kirin",
     "learusskiyStep2": "Luyện phát âm",
     "learusskiyStep3": "Viết bằng tiếng Nga",
@@ -1612,6 +1702,11 @@ const portfolioTranslations = {
     "aniTag": "Bộ sưu tập thẻ"
   },
   "id": {
+    "morseStep1": "Ketuk singkat untuk titik",
+    "morseStep2": "Tahan untuk garis",
+    "morseStep3": "Ikuti peta",
+    "morseIndex": "08 / Belajar Morse",
+    "morse": "Gim peramban untuk belajar kode Morse: ketuk singkat untuk titik, tahan untuk garis, dan ikuti peta pohon kode yang menyala saat Anda mengetik.",
     "learusskiyStep1": "Pelajari alfabet Kiril",
     "learusskiyStep2": "Latih pelafalan",
     "learusskiyStep3": "Tulis dalam bahasa Rusia",
