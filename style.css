@@ -80,7 +80,9 @@ img { display: block; max-width: 100%; height: auto; }
   justify-content: space-between;
   gap: .75rem 1.5rem;
 }
-.brand { font: 700 1.25rem var(--display); white-space: nowrap; }
+.brand { display: inline-flex; align-items: center; font: 700 1.25rem var(--display); white-space: nowrap; }
+.brand__mark { width: 1.45em; height: 1.45em; flex: none; margin-inline-end: .4em; }
+.brand__node { fill: var(--accent); }
 .brand span { color: var(--accent); margin-inline: .14em; }
 .topbar nav { display: flex; flex-wrap: wrap; gap: .25rem 1.6rem; }
 .topbar nav a {

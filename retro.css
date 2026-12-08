@@ -149,6 +149,8 @@ html[data-view="retro"] .brand {
   text-decoration: none;
 }
 html[data-view="retro"] .brand span { color: #ffbadf; }
+html[data-view="retro"] .brand__mark { display: inline-block; vertical-align: -5px; margin-inline-end: 2px; filter: drop-shadow(2px 2px 0 #002c7a); }
+html[data-view="retro"] .brand__node { fill: #ffbadf; }
 html[data-view="retro"] .topbar nav { display: flex; gap: 0; }
 html[data-view="retro"] .topbar nav a {
   min-height: 25px;
