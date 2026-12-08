@@ -1,4 +1,4 @@
-# F404X Portfolio
+# <img src="favicon.svg" alt="" height="28"> F404X Portfolio
 
 The personal portfolio of **Enzo dos Santos (F404X)**, a Computer Science student who works with real estate registry operations and IT support in Brazil. The site brings together selected projects, my technical background, and ways to get in touch.
 
