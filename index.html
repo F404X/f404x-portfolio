@@ -17,19 +17,19 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
   <script>document.documentElement.dataset.view = new URLSearchParams(location.search).get("view") === "retro" ? "retro" : "modern";</script>
-  <link rel="stylesheet" href="style.css?v=346822e36ff1">
-  <link rel="stylesheet" href="retro.css?v=a24ebeeb756c">
-  <script src="translations.js?v=803880a622d0" defer></script>
-  <script src="script.js?v=77708bc5057f" defer></script>
+  <link rel="stylesheet" href="style.css?v=1043c52036ba">
+  <link rel="stylesheet" href="retro.css?v=c6e273bff0fa">
+  <script src="translations.js?v=4573732f9b6a" defer></script>
+  <script src="script.js?v=e53df4404b60" defer></script>
 </head>
 <body>
   <!-- Classic-web header, shown only in ?view=retro. Decorative. -->
   <div class="retro-banner" aria-hidden="true">
-    <p class="retro-banner__hello"><span class="retro-spin">&#10022;</span> Welcome to <span class="retro-spin">&#10022;</span></p>
-    <p class="retro-banner__title">F404X's Homepage</p>
-    <p class="retro-banner__sub">Enzo dos Santos &middot; <span class="retro-blink">NEW!</span> projects added</p>
-    <p class="retro-banner__construction"><span>&#9888; THIS SITE IS ALWAYS UNDER CONSTRUCTION &#9888;</span></p>
-    <div class="retro-ticker"><div class="retro-ticker__track"><span>*** Thanks for stopping by! *** Check out my projects below *** Don't forget to bookmark this page (Ctrl+D) *** </span><span>*** Thanks for stopping by! *** Check out my projects below *** Don't forget to bookmark this page (Ctrl+D) *** </span></div></div>
+    <p class="retro-banner__hello"><span class="retro-spin">&#10022;</span> <span data-i18n="rWelcome">Welcome to</span> <span class="retro-spin">&#10022;</span></p>
+    <p class="retro-banner__title" data-i18n="rTitle">F404X's Homepage</p>
+    <p class="retro-banner__sub">Enzo dos Santos &middot; <span class="retro-blink" data-i18n="rNew">NEW!</span> <span data-i18n="rAdded">projects added</span></p>
+    <p class="retro-banner__construction"><span data-i18n="rBuild">THIS SITE IS ALWAYS UNDER CONSTRUCTION</span></p>
+    <div class="retro-ticker"><div class="retro-ticker__track"><span data-i18n="rTicker">*** Thanks for stopping by! *** Check out my projects below *** Don't forget to bookmark this page (Ctrl+D) *** </span><span data-i18n="rTicker">*** Thanks for stopping by! *** Check out my projects below *** Don't forget to bookmark this page (Ctrl+D) *** </span></div></div>
   </div>
   <a class="skip-link" href="#main"><span data-i18n="skip">Skip to content</span></a>
   <header class="topbar">
@@ -72,6 +72,7 @@
 
   <main id="main" class="shell">
     <section id="home" class="hero" aria-labelledby="hero-title">
+      <span class="retro-profile" aria-hidden="true" data-i18n="bioTitle">About me</span>
       <canvas id="cursor-canvas" aria-hidden="true"></canvas>
       <div class="hero__intro">
         <p class="eyebrow"><span class="marker"></span> <span data-i18n="portfolio">Portfolio / F404X</span></p>
@@ -288,15 +289,18 @@
       <p id="email-feedback" class="email-feedback" role="status"></p>
     </section>
     <div class="retro-badges" aria-hidden="true">
-      <p class="retro-counter">You are visitor number <b>0 0 0 4 0 4</b></p>
+      <p class="retro-counter"><span data-i18n="rVisitor">You are visitor number</span> <b>0 0 0 4 0 4</b></p>
       <div class="retro-badges__row">
-        <span>MADE WITH<br>NOTEPAD</span>
+        <span data-i18n="rMade">MADE WITH
+NOTEPAD</span>
         <span>HTML<br>4.01</span>
         <span>F404X<br>4EVER!</span>
-        <span>NO<br>POP-UPS</span>
-        <span>GET<br>FIREFOX</span>
+        <span data-i18n="rNoPop">NO
+POP-UPS</span>
+        <span data-i18n="rFirefox">GET
+FIREFOX</span>
       </div>
-      <p>Best viewed in 800&times;600 with Internet Explorer 6 or Netscape 7</p>
+      <p data-i18n="rBest">Best viewed in 800×600 with Internet Explorer 6 or Netscape 7</p>
     </div>
   </main>
 
