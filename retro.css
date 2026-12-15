@@ -27,6 +27,8 @@ html[data-view="retro"] body {
     radial-gradient(1px 1px at 118px 96px, #fff 50%, transparent 51%),
     radial-gradient(1.5px 1.5px at 78px 128px, #fff 50%, transparent 51%);
   background-size: 140px 140px;
+  animation: retro-drift 45s linear infinite;
+  overflow-x: clip;
 }
 html[data-view="retro"] * { border-radius: 0 !important; }
 html[data-view="retro"] :is(h1, h2, h3) { letter-spacing: 0; line-height: 1.2; }
@@ -60,6 +62,7 @@ html[data-view="retro"] .retro-banner__title {
   background-clip: text;
   -webkit-text-fill-color: transparent;
   filter: drop-shadow(3px 3px 0 #990066);
+  animation: retro-shimmer 4s ease-in-out infinite;
 }
 html[data-view="retro"] .retro-banner__sub { margin-top: 4px !important; color: #ccccff; font: 11px/1.5 Verdana, sans-serif; }
 html[data-view="retro"] .retro-blink { color: #ff3333; font-weight: bold; animation: retro-blink 1s steps(1) infinite; }
@@ -68,7 +71,8 @@ html[data-view="retro"] .retro-banner__construction {
   margin: 8px -8px 0 !important;
   padding: 3px 4px;
   border-block: 2px solid #000;
-  background: repeating-linear-gradient(-45deg, #ffcc00 0 12px, #000 12px 24px);
+  background: linear-gradient(135deg, #ffcc00 25%, #000 25% 50%, #ffcc00 50% 75%, #000 75%) 0 0 / 34px 34px;
+  animation: retro-stripes 1.2s linear infinite;
   color: #000;
   font: bold 11px/1.3 Arial, sans-serif;
 }
@@ -191,7 +195,7 @@ html[data-view="retro"] .hero::before {
 }
 html[data-view="retro"] #cursor-canvas { display: none; }
 html[data-view="retro"] .portrait { order: -1; width: 100%; max-width: 100%; margin: 0; padding: 0; }
-html[data-view="retro"] .portrait__frame { padding: 0; border: 1px solid #000; background: #fff; box-shadow: none; }
+html[data-view="retro"] .portrait__frame { padding: 3px; border: 0; background: repeating-linear-gradient(90deg, #f00 0, #f90 30px, #ff0 60px, #0c0 90px, #00f 120px, #90f 150px, #f00 180px) 0 0 / 180px 100%; box-shadow: none; animation: retro-rainbow-wide 2.5s linear infinite; }
 html[data-view="retro"] .portrait__frame::before,
 html[data-view="retro"] .portrait__frame::after { content: none; }
 html[data-view="retro"] .portrait img { width: 100%; aspect-ratio: 1; object-fit: cover; filter: none; }
@@ -214,13 +218,20 @@ html[data-view="retro"] .section > .eyebrow,
 html[data-view="retro"] .about .eyebrow { display: none; }
 html[data-view="retro"] .section h2 {
   margin: 0 0 8px;
-  padding-bottom: 5px;
+  padding-bottom: 9px;
+  position: relative;
   color: #cc0000;
   font: bold 22px/1.2 "Times New Roman", serif;
-  /* Rainbow <hr> under every heading */
-  border-bottom: 4px solid;
-  border-image: linear-gradient(90deg, #f00, #f90, #ff0, #0c0, #00f, #90f) 1;
   text-shadow: 1px 1px 0 #ffcccc;
+}
+/* Animated rainbow <hr> under every heading */
+html[data-view="retro"] .section h2::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 4px;
+  background: repeating-linear-gradient(90deg, #f00 0, #f90 40px, #ff0 80px, #0c0 120px, #00f 160px, #90f 200px, #f00 240px) 0 0 / 240px 4px;
+  animation: retro-rainbow 3s linear infinite;
 }
 html[data-view="retro"] .section h2::before { content: "\00bb  "; color: #000080; white-space: pre; }
 html[data-view="retro"] .section__intro { max-width: none; margin: 0 0 8px; color: #000; font: 12px/1.5 Verdana, sans-serif; }
@@ -365,4 +376,55 @@ html[data-view="retro"] .footer .text-link { color: #00ffff; }
   html[data-view="retro"] .retro-ticker__track { animation: none; width: auto; }
   html[data-view="retro"] .retro-ticker__track > span:last-child { display: none; }
   html[data-view="retro"] .retro-ticker__track > span { white-space: normal; }
+}
+
+/* More motion: spinning stars, bouncing arrows, flashing buttons, sparkle trail */
+html[data-view="retro"] .retro-spin { display: inline-block; color: #ffff66; animation: retro-spin 2.4s linear infinite; }
+html[data-view="retro"] .retro-banner__hello .retro-spin:last-child { animation-direction: reverse; }
+html[data-view="retro"] .project h3::before { display: inline-block; animation: retro-nudge 0.9s steps(3) infinite; }
+html[data-view="retro"] .project:hover h3 { animation: retro-wiggle 0.4s linear infinite; }
+html[data-view="retro"] .hero h1 { animation: retro-colors 3s steps(1) infinite; }
+html[data-view="retro"] .hero::before { animation: retro-bar 2s steps(1) infinite; }
+html[data-view="retro"] .retro-counter b { animation: retro-flicker 1.6s steps(1) infinite; }
+html[data-view="retro"] .retro-badges__row span { animation: retro-flash 2.2s steps(1) infinite; }
+html[data-view="retro"] .retro-badges__row span:nth-child(2) { animation-delay: -0.4s; }
+html[data-view="retro"] .retro-badges__row span:nth-child(3) { animation-delay: -0.9s; }
+html[data-view="retro"] .retro-badges__row span:nth-child(4) { animation-delay: -1.3s; }
+html[data-view="retro"] .retro-badges__row span:nth-child(5) { animation-delay: -1.8s; }
+html[data-view="retro"] .footer .text-link { animation: retro-blink 1.4s steps(1) infinite; }
+html[data-view="retro"] :is(.section, .hero) { animation: retro-pop 0.5s steps(5) backwards; }
+html[data-view="retro"] .project { animation: retro-pop 0.5s steps(5) backwards; }
+html[data-view="retro"] .project:nth-child(2) { animation-delay: 0.08s; }
+html[data-view="retro"] .project:nth-child(3) { animation-delay: 0.16s; }
+html[data-view="retro"] .project:nth-child(4) { animation-delay: 0.24s; }
+html[data-view="retro"] .project:nth-child(n+5) { animation-delay: 0.32s; }
+html[data-view="retro"] .retro-spark {
+  position: absolute;
+  z-index: 50;
+  pointer-events: none;
+  font: bold 14px/1 Arial, sans-serif;
+  animation: retro-fall 0.9s ease-in forwards;
+}
+@keyframes retro-drift { to { background-position: 140px 140px; } }
+@keyframes retro-shimmer {
+  0%, 100% { filter: drop-shadow(3px 3px 0 #990066) hue-rotate(0deg); transform: scale(1); }
+  50% { filter: drop-shadow(3px 3px 0 #006699) hue-rotate(-40deg); transform: scale(1.04); }
+}
+@keyframes retro-stripes { to { background-position: 34px 0; } }
+@keyframes retro-rainbow { to { background-position: 240px 0; } }
+@keyframes retro-rainbow-wide { to { background-position: 180px 0; } }
+@keyframes retro-spin { to { transform: rotate(360deg); } }
+@keyframes retro-nudge { 50% { transform: translateX(4px); } }
+@keyframes retro-wiggle { 25% { transform: translateX(-1px) rotate(-0.4deg); } 75% { transform: translateX(1px) rotate(0.4deg); } }
+@keyframes retro-colors { 0% { color: #800000; } 33% { color: #000080; } 66% { color: #006600; } }
+@keyframes retro-bar { 50% { background: #800080; } }
+@keyframes retro-flicker { 0% { color: #33ff33; } 50% { color: #00aa00; } 80% { color: #99ff99; } }
+@keyframes retro-flash { 0%, 100% { filter: none; } 50% { filter: brightness(1.5) saturate(1.4); } }
+@keyframes retro-pop { from { opacity: 0; transform: translateY(8px) scale(0.98); } }
+@keyframes retro-fall { to { opacity: 0; transform: translateY(26px) rotate(120deg); } }
+@media (prefers-reduced-motion: reduce) {
+  html[data-view="retro"] body,
+  html[data-view="retro"] :is(.retro-banner__title, .retro-banner__construction, .section h2::after, .portrait__frame, .retro-spin, .hero h1, .hero::before, .retro-counter b, .retro-badges__row span, .footer .text-link, .section, .hero, .project) { animation: none !important; }
+  html[data-view="retro"] .project h3::before, html[data-view="retro"] .project:hover h3 { animation: none; }
+  html[data-view="retro"] .retro-spark { display: none; }
 }

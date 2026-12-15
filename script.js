@@ -384,3 +384,19 @@ let savedLanguage;
 try { savedLanguage = localStorage.getItem("portfolio-language"); } catch { /* Storage can be disabled. */ }
 setPortfolioLocale(portfolioLanguages.find(([code]) => code === savedLanguage) ?? portfolioLanguages[0]);
 languagePicker.hidden = false;
+
+// Classic view only: a trail of falling sparkles behind the mouse.
+if (document.documentElement.dataset.view === "retro" && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const glyphs = ["✦", "✧", "★", "✶"], colors = ["#ffff66", "#ff66cc", "#66ffff", "#99ff66"];
+  let last = 0;
+  addEventListener("pointermove", (e) => {
+    if (e.pointerType === "touch" || e.timeStamp - last < 45) return;
+    last = e.timeStamp;
+    const s = document.createElement("span");
+    s.className = "retro-spark";
+    s.textContent = glyphs[Math.floor(Math.random() * glyphs.length)];
+    s.style.cssText = `left:${e.pageX + 6}px;top:${e.pageY + 6}px;color:${colors[Math.floor(Math.random() * colors.length)]};text-shadow:0 0 3px #000`;
+    document.body.append(s);
+    s.addEventListener("animationend", () => s.remove());
+  });
+}
