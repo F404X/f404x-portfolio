@@ -17,20 +17,19 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
   <script>document.documentElement.dataset.view = new URLSearchParams(location.search).get("view") === "retro" ? "retro" : "modern";</script>
-  <link rel="stylesheet" href="style.css?v=f2a3b5e1ca02">
-  <link rel="stylesheet" href="retro.css?v=f422bbb4fe9b">
-  <script src="translations.js?v=803880a622d0" defer></script>
-  <script src="script.js?v=cb926e9b1550" defer></script>
+  <link rel="stylesheet" href="style.css?v=346822e36ff1">
+  <link rel="stylesheet" href="retro.css?v=82b5572b5299">
+  <script src="translations.js?v=40cbb155c546" defer></script>
+  <script src="script.js?v=72eaa8849079" defer></script>
 </head>
 <body>
-  <!-- Decorative homage to the old desktop web; not a real browser UI. -->
-  <div class="retro-browser" aria-hidden="true">
-    <div class="retro-browser__title">
-      <span class="retro-browser__title-text"><span class="retro-browser__icon">e</span><span>F404X's Home Page - Internet Explorer</span></span>
-      <span class="retro-browser__window-controls"><i>_</i><i>□</i><i>×</i></span>
-    </div>
-    <div class="retro-browser__menus"><span>File</span><span>Edit</span><span>View</span><span>Favorites</span><span>Tools</span><span>Help</span></div>
-    <div class="retro-browser__address"><b>Address:</b><span>https://f404x.net/?view=retro</span><em>Go</em></div>
+  <!-- Classic-web header, shown only in ?view=retro. Decorative. -->
+  <div class="retro-banner" aria-hidden="true">
+    <p class="retro-banner__hello">~*~ Welcome to ~*~</p>
+    <p class="retro-banner__title">F404X's Homepage</p>
+    <p class="retro-banner__sub">Enzo dos Santos &middot; est. 2019 &middot; <span class="retro-blink">NEW!</span> projects added</p>
+    <p class="retro-banner__construction"><span>&#9888; THIS SITE IS ALWAYS UNDER CONSTRUCTION &#9888;</span></p>
+    <div class="retro-ticker"><div class="retro-ticker__track"><span>*** Thanks for stopping by! *** Check out my projects below *** Don't forget to bookmark this page (Ctrl+D) *** </span><span>*** Thanks for stopping by! *** Check out my projects below *** Don't forget to bookmark this page (Ctrl+D) *** </span></div></div>
   </div>
   <a class="skip-link" href="#main"><span data-i18n="skip">Skip to content</span></a>
   <header class="topbar">
@@ -72,13 +71,6 @@
   </header>
 
   <main id="main" class="shell">
-    <div class="retro-banner" aria-hidden="true">
-      <span class="retro-banner__star">✧ ✦ ✧</span>
-      <strong>f404x.net</strong>
-      <small>~ home sweet homepage ~<br>★ welcome to the old internet ★</small>
-      <span class="retro-banner__badge">[ WEB 2000s ]</span>
-    </div>
-    <div class="retro-ticker" aria-hidden="true"><div class="retro-ticker__track"><span>★ ★ ★ WELCOME TO MY HOME PAGE!!! ★ ★ ★ www.f404x.net ★ ★ ★ YOU HAVE FOUND THE OLD WEB ★ ★ ★</span><span>★ ★ ★ WELCOME TO MY HOME PAGE!!! ★ ★ ★ www.f404x.net ★ ★ ★ YOU HAVE FOUND THE OLD WEB ★ ★ ★</span><span>★ ★ ★ WELCOME TO MY HOME PAGE!!! ★ ★ ★ www.f404x.net ★ ★ ★ YOU HAVE FOUND THE OLD WEB ★ ★ ★</span><span>★ ★ ★ WELCOME TO MY HOME PAGE!!! ★ ★ ★ www.f404x.net ★ ★ ★ YOU HAVE FOUND THE OLD WEB ★ ★ ★</span></div></div>
     <section id="home" class="hero" aria-labelledby="hero-title">
       <canvas id="cursor-canvas" aria-hidden="true"></canvas>
       <div class="hero__intro">
@@ -296,10 +288,15 @@
       <p id="email-feedback" class="email-feedback" role="status"></p>
     </section>
     <div class="retro-badges" aria-hidden="true">
-      <span>WORLD WIDE<br>WEB</span>
-      <span>F404X<br>4EVER!</span>
-      <span>NO<br>POP-UPS</span>
-      <span>BEST VIEWED<br>ONLINE</span>
+      <p class="retro-counter">You are visitor number <b>0 0 0 4 0 4</b></p>
+      <div class="retro-badges__row">
+        <span>MADE WITH<br>NOTEPAD</span>
+        <span>HTML<br>4.01</span>
+        <span>F404X<br>4EVER!</span>
+        <span>NO<br>POP-UPS</span>
+        <span>GET<br>FIREFOX</span>
+      </div>
+      <p>Best viewed in 800&times;600 with Internet Explorer 6 or Netscape 7</p>
     </div>
   </main>
 

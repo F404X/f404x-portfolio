@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "style.css"
+      - "retro.css"
       - "script.js"
       - "translations.js"
       - "_build/cache-bust.mjs"

@@ -497,4 +497,4 @@ figcaption span:last-child { color: var(--muted); }
 .view-switch:hover { border-color: var(--accent); color: var(--accent); }
 .view-switch svg { display: block; flex: none; width: 18px; height: 18px; image-rendering: pixelated; }
 .view-switch__return { font: bold 1.4rem/1 Georgia, serif; }
-.view-switch--modern, .retro-banner, .retro-browser, .retro-ticker, .retro-badges { display: none; }
+.view-switch--modern, .retro-banner, .retro-badges { display: none; }
